@@ -14,17 +14,20 @@
 
 ---
 
-### 🦾Languages 
-<!--https://github.com/tandpfun/skill-icons?tab=readme-ov-file#icons-per-line-->
-[![My Skills](https://skillicons.dev/icons?i=react,tailwind,js,python,c,cpp,sql&theme=dark)](https://skillicons.dev)
+### 🦾 Languages
+[![Languages](https://skillicons.dev/icons?i=js,python,cpp,sql&theme=dark)](https://skillicons.dev)
 
-### 🛠Tools 
-<!--https://github.com/tandpfun/skill-icons?tab=readme-ov-file#icons-per-line-->
-[![My Skills](https://skillicons.dev/icons?i=git,github,pr,au,ps,ai,figma,sketchup,&theme=dark)](https://skillicons.dev)
+### ⚛️ Frameworks & Libraries
+[![Frameworks](https://skillicons.dev/icons?i=react,tailwind&theme=dark)](https://skillicons.dev)
 
-### 💻Operating System
-<!--https://github.com/tandpfun/skill-icons?tab=readme-ov-file#icons-per-line-->
-[![My Skills](https://skillicons.dev/icons?i=windows,apple,kali,linux&theme=dark)](https://skillicons.dev)
+### 🛠 Tools & Version Control
+[![Tools](https://skillicons.dev/icons?i=git,github&theme=dark)](https://skillicons.dev)
+
+### 🎨 Design & Media
+[![Design](https://skillicons.dev/icons?i=figma,sketchup,ps,ai,pr,au&theme=dark)](https://skillicons.dev)
+
+### 💻 Operating Systems
+[![OS](https://skillicons.dev/icons?i=windows,apple,kali,linux&theme=dark)](https://skillicons.dev)
 
 <h3 align="center">Connect with me</h3>
 <p align="center">
