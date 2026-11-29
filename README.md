@@ -33,6 +33,7 @@
 <p align="center">
 <!-- <a href="https://twitter.com/lifegoes01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="lifegoes01" height="30" width="40" /></a> -->
 <a href="https://linkedin.com/in/yashgupta-cse" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yashgupta-cse" height="30" width="40" /></a>
+<a href="https://yash-gupta-cse.netlify.app" target="blank"><img align="center" src="https://api.iconify.design/mdi/web.svg?color=%230077B5" alt="Portfolio Website" height="32" width="40" /></a>
 </p>
 
 --- 
@@ -45,7 +46,3 @@
 <!--Enable Stats Later-->
 
 <!--SOME THEMES:::: dark, radical, merko, gruvbox, tokyonight, onedark, cobalt, synthwave, highcontrast, dracula-->
-
-
-
-
